@@ -2,6 +2,7 @@
 #include <string>
 using namespace std;
 
+//PUTO EL QUE LO LEA
 
 struct Usuario{
     string nombreUsuario;

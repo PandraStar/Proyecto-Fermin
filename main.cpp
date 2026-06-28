@@ -1,14 +1,14 @@
 #include <iostream>
 #include <string>
-using namespace std;
 
-//PUTO EL QUE LO LEA
+using namespace std;
 
 struct Usuario{
     string nombreUsuario;
     string contrasena;
     int ocupado;
 };
+
 Usuario sesion[10]; // Array para almacenar hasta 10 sesiones de usuario
 
 struct PermisosDelSistema{
@@ -23,11 +23,14 @@ struct PermisosDelSistema{
     bool estadoDeSituacionFinanciera = true;
     bool estadoDeResultados = true;
 };
+
 PermisosDelSistema permisos[2]; // Array para almacenar los permisos de hasta 2 usuarios
+
 void AdministradorMenu(int us);
 void ContadoresMenu(int us);
 void AdministrarUsuarios();
 void ReportesBasicos();
+
 int Leer();
 int inicioSesion();
 
@@ -200,8 +203,6 @@ void ContadoresMenu(int us){
 
     }while (op != 0);
 }
-
-
 
 void AdministrarUsuarios() {
     cout << "> > Administrar Usuarios < <" << endl;

@@ -8,10 +8,9 @@ struct Usuario{
     string contrasena;
     int ocupado;
 };
-
-Usuario sesion[10]; // Array para almacenar hasta 10 sesiones de usuario
-
 struct PermisosDelSistema{
+
+
     bool IniciarSesion = true;
     bool CerrarSesion = true;
     bool AdministrarUsuario = false;
@@ -24,6 +23,7 @@ struct PermisosDelSistema{
     bool estadoDeResultados = true;
 };
 
+Usuario sesion[10]; // Array para almacenar hasta 10 sesiones de usuario
 PermisosDelSistema permisos[2]; // Array para almacenar los permisos de hasta 2 usuarios
 
 void AdministradorMenu(int us);
